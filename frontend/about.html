@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Brand Story of AURELIA - Crafting modern luxury.">
+    <title>AURELIA | Brand Story</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="main-header" class="glass-header solid-bg">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">AURELIA</a>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Shop</a>
+                <a href="about.html" class="active">Brand Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="cart-toggle" class="cart-btn">
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: $<span id="cart-total-price">0.00</span></div>
+            <a href="checkout.html" class="btn checkout-btn">Proceed to Checkout</a>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <main class="page-content">
+        <section class="about-hero fade-in-section">
+            <div class="container">
+                <h1 class="page-title">The Essence of Aurelia</h1>
+                <p class="subtitle">A pursuit of minimalist perfection.</p>
+            </div>
+        </section>
+
+        <section class="editorial-content fade-in-section">
+            <div class="container">
+                <div class="two-col-layout">
+                    <div class="text-col">
+                        <h2>Our Heritage</h2>
+                        <p>Founded on the principles of timeless design and uncompromising quality, AURELIA stands at the intersection of modern minimalism and classic luxury. We believe that true elegance lies in simplicity—the careful reduction of the unnecessary to elevate the essential.</p>
+                        <p>Each piece in our collection is meticulously crafted by master artisans using only the finest ethically sourced materials. From our supple Italian leathers to our precision-engineered mechanical movements, every detail is considered, refined, and perfected.</p>
+                    </div>
+                    <div class="image-col">
+                        <div class="editorial-image-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer fade-in-section">
+        <p>&copy; 2026 AURELIA. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
